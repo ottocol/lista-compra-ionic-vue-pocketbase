@@ -1,16 +1,24 @@
 import { createRouter, createWebHistory } from '@ionic/vue-router';
 import { RouteRecordRaw } from 'vue-router';
-import HomePage from '../views/HomePage.vue'
+import LoginPage from '@/views/LoginPage.vue';
+import ListaCompraPage from '@/views/ListaCompraPage.vue'
+
+
 
 const routes: Array<RouteRecordRaw> = [
   {
     path: '/',
-    redirect: '/home'
+    redirect: '/login'
   },
   {
-    path: '/home',
-    name: 'Home',
-    component: HomePage
+    path: '/login',
+    name: 'Login',
+    component: LoginPage
+  },
+  {
+    path: '/lista-compra',
+    name: 'ListaCompra',
+    component: ListaCompraPage
   }
 ]
 
